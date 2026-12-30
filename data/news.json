@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T08:33:42.108864+00:00",
+  "updated_at": "2026-12-30T16:55:15.565040+00:00",
   "items": [
     {
       "title": "Commodities continue to be dearer",
@@ -9,25 +9,60 @@
       "description": "The commodity price rally, largely driven by the fuel price hike, continued last week with a sharp rise in prices of different essential items, further squeezing the purchasing capacity of limited-income people. The wholesale prices of puls"
     },
     {
-      "title": "যুদ্ধ, শুল্ক ও এআই: ২০২৬ সালে বিশ্ববাণিজ্যের বড় পাঁচটি ঘটনা",
-      "url": "https://www.prothomalo.com/business/world-business/sxhx1tc04e",
+      "title": "চিনি, তেল ও ডাল কেনার প্রস্তাব অনুমোদন করেনি ক্রয় কমিটি",
+      "url": "https://www.prothomalo.com/business/economics/vx2zzyrqxf",
       "source": "Prothom Alo",
-      "published_at": "Wed, 30 Dec 2026 07:13:27 +0000",
-      "description": "মধ্যপ্রাচ্যের সংঘাতে জ্বালানি সরবরাহ ও আন্তর্জাতিক পণ্য পরিবহন ব্যাহত হয়েছে। যুক্তরাষ্ট্রের প্রেসিডেন্ট ডোনাল্ড ট্রাম্পের শুল্কনীতি নিয়ে আইনি লড়াই নতুন মাত্রা পেয়েছে।"
+      "published_at": "Wed, 30 Dec 2026 15:36:12 +0000",
+      "description": "আজ বুধবার অর্থ ও পরিকল্পনামন্ত্রী আমির খসরু মাহমুদ চৌধুরীর সভাপতিত্বে অনুষ্ঠিত সরকারি ক্রয়সংক্রান্ত মন্ত্রিসভা কমিটির বৈঠক থেকে বাণিজ্য মন্ত্রণালয়ের তিনটি প্রস্তাব ফেরত পাঠানো হয়।"
     },
     {
-      "title": "কম্বল পেয়ে শহীদজায়া বললেন, ‘অ্যালা শান্তিত ঘুমাবা পারিমো’",
-      "url": "https://trust.prothomalo.com/activities/relief-fund/jamzi7fiys",
+      "title": "ব্যাংক খাতে সংকট সামালের চেষ্টা, বছর শেষ হলো সাইবার হামলায়",
+      "url": "https://www.prothomalo.com/business/bank/0e8drfv61n",
       "source": "Prothom Alo",
-      "published_at": "Wed, 30 Dec 2026 06:14:51 +0000",
-      "description": "প্রথম আলো ট্রাস্টের উদ্যোগে ও মিউচ্যুয়াল ট্রাস্ট ব্যাংকের সৌজন্যে গতকাল ঠাকুরগাঁওয়ে ৩০০ জনকে কম্বল দেওয়া হয়েছে।"
+      "published_at": "Wed, 30 Dec 2026 09:04:43 +0000",
+      "description": "বাংলাদেশ ব্যাংক"
     },
     {
-      "title": "রিজার্ভের ডলার দিয়ে দাম নিয়ন্ত্রণের চেষ্টা বাংলাদেশ ব্যাংকের",
-      "url": "https://www.prothomalo.com/business/680cghou3s",
-      "source": "Prothom Alo",
-      "published_at": "Wed, 30 Dec 2026 04:30:00 +0000",
-      "description": ""
+      "title": "Taka loses 2.6% against dollar in 2026",
+      "url": "https://www.thedailystar.net/business/news/taka-loses-26-against-dollar-2026-4373796",
+      "source": "The Daily Star",
+      "published_at": "Wed, 30 Dec 26 20:46:25 +0600",
+      "description": "A US dollar was traded at Tk 125.52 in interbank transactions today, up 2.64 percent from Tk 122.29 on the same day a year ago"
+    },
+    {
+      "title": "Bangladesh Bank to announce monetary policy for Jan-Mar tomorrow",
+      "url": "https://www.thedailystar.net/business/news/bangladesh-bank-announce-monetary-policy-jan-mar-tomorrow-4373741",
+      "source": "The Daily Star",
+      "published_at": "Wed, 30 Dec 26 19:04:37 +0600",
+      "description": "The press conference will be held at 2pm at the Bangladesh Bank headquarters in Motijheel."
+    },
+    {
+      "title": "Govt repays Tk 5,000 crore as first sukuk matures",
+      "url": "https://www.thedailystar.net/business/news/govt-repays-tk-5000-crore-first-sukuk-matures-4373696",
+      "source": "The Daily Star",
+      "published_at": "Wed, 30 Dec 26 18:20:26 +0600",
+      "description": "Bangladesh has repaid investors Tk 5,000 crore following the maturity of the country's first-ever government sukuk bond used for budget deficit financing, marking a milestone in public debt management and Shariah-compliant funding."
+    },
+    {
+      "title": "UCB chairman, associates to buy Tk 180 crore worth shares of the bank",
+      "url": "https://www.thedailystar.net/business/news/ucb-chairman-associates-buy-tk-180-crore-worth-shares-the-bank-4373591",
+      "source": "The Daily Star",
+      "published_at": "Wed, 30 Dec 26 16:09:34 +0600",
+      "description": "At present, each UCB share is priced at Tk 9.1, so the planned purchases may cost around Tk 180 crore"
+    },
+    {
+      "title": "City Bank to raise authorised capital to Tk 3,000cr, expand board",
+      "url": "https://www.thedailystar.net/business/news/city-bank-raise-authorised-capital-tk-3000cr-expand-board-4373561",
+      "source": "The Daily Star",
+      "published_at": "Wed, 30 Dec 26 15:46:15 +0600",
+      "description": "The move is subject to shareholder and regulatory approval, said City Bank in a disclosure to the Dhaka Stock Exchange today."
+    },
+    {
+      "title": "BB extends loan settlement deadline under special exit facility",
+      "url": "https://www.thedailystar.net/business/news/bb-extends-loan-settlement-deadline-under-special-exit-facility-4373511",
+      "source": "The Daily Star",
+      "published_at": "Wed, 30 Dec 26 14:43:48 +0600",
+      "description": "According to a circular issued by the Banking Regulation and Policy Department-1 of Bangladesh Bank, banks will now have until January 31, 2027, to settle all applications received under the facility."
     },
     {
       "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
@@ -35,55 +70,6 @@
       "source": "The Daily Star",
       "published_at": "Wed, 30 Dec 26 13:38:02 +0600",
       "description": "The central bank's advisory to banks has not been previously reported."
-    },
-    {
-      "title": "Seven most-viewed Star Business news of 2026",
-      "url": "https://www.thedailystar.net/business/news/seven-most-viewed-star-business-news-2026-4373471",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 13:21:01 +0600",
-      "description": "In 2026, Star Business readers followed stories shaping the economy, from redesigned banknotes and tax deadlines to livestock markets, farm losses and food innovation, while agricultural pressures and efforts to secure essential supplies al"
-    },
-    {
-      "title": "Midland Bank opens Amishapara Islami banking branch in Noakhali",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/midland-bank-opens-amishapara-islami-banking-branch-noakhali-4373166",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 00:00:00 +0600",
-      "description": "Midland Bank PLC on Monday launched its Amishapara Islami banking branch at Amishapara Bazar in Sonaimuri upazila of Noakhali."
-    },
-    {
-      "title": "NRBC Bank partners with BRAC Healthcare for health benefits",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/nrbc-bank-partners-brac-healthcare-health-benefits-4373161",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 00:00:00 +0600",
-      "description": "NRBC Bank PLC has signed a corporate healthcare benefits agreement with BRAC Healthcare Limited to provide healthcare privileges to the bank’s debit, credit and prepaid cardholders, as well as healthcare benefits to its employees."
-    },
-    {
-      "title": "Mutual Trust Bank, Berger Paints partner to offer customer privileges",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/mutual-trust-bank-berger-paints-partner-offer-customer-privileges-4373156",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 00:00:00 +0600",
-      "description": "Mutual Trust Bank (MTB) PLC has signed a memorandum of understanding (MoU) with Berger Paints Bangladesh Limited (BPBL) aimed at enhancing customer value, strengthening institutional collaboration and advancing women’s empowerment."
-    },
-    {
-      "title": "Shafiul Azam elected BAFEDA vice-chairman",
-      "url": "https://www.thedailystar.net/business/economy/news/shafiul-azam-elected-bafeda-vice-chairman-4373151",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 00:00:00 +0600",
-      "description": "Md Shafiul Azam, managing director of Modhumoti Bank PLC, has been elected vice-chairman of the Bangladesh Foreign Exchange Dealers’ Association (BAFEDA) for the 2027-28 term."
-    },
-    {
-      "title": "Chinese company to invest $20m in Mongla EPZ",
-      "url": "https://www.thedailystar.net/business/economy/news/chinese-company-invest-20m-mongla-epz-4373136",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 00:00:00 +0600",
-      "description": "Chinese company Ambery (BD) Garment Co Ltd will invest $20 million to set up a high-end garment manufacturing factory at Mongla Export Processing Zone (MEPZ) in Bagerhat."
-    },
-    {
-      "title": "City Bank launches UnionPay SplendorPlus credit card",
-      "url": "https://www.thedailystar.net/business/economy/news/city-bank-launches-unionpay-splendorplus-credit-card-4373131",
-      "source": "The Daily Star",
-      "published_at": "Wed, 30 Dec 26 00:00:00 +0600",
-      "description": "City Bank PLC yesterday launched a new UnionPay SplendorPlus credit card at a programme held in Dhaka."
     }
   ],
   "errors": []
