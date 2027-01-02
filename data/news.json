@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:00:02.357862+00:00",
+  "updated_at": "2027-01-02T05:54:48.978312+00:00",
   "items": [
     {
       "title": "Commodities continue to be dearer",
@@ -7,6 +7,20 @@
       "source": "The Business Standard",
       "published_at": "Fri, 12 Nov 2021 17:30:00 +0000",
       "description": "The commodity price rally, largely driven by the fuel price hike, continued last week with a sharp rise in prices of different essential items, further squeezing the purchasing capacity of limited-income people. The wholesale prices of puls"
+    },
+    {
+      "title": "ব্যাংকের অর্ধেক আমানতই এখন এফডিআর",
+      "url": "https://www.prothomalo.com/business/bank/ttiuotuiyz",
+      "source": "Prothom Alo",
+      "published_at": "Sat, 02 Jan 2027 05:00:00 +0000",
+      "description": ""
+    },
+    {
+      "title": "Keeping customers’ money safe",
+      "url": "https://www.thedailystar.net/business/news/keeping-customers-money-safe-4375391",
+      "source": "The Daily Star",
+      "published_at": "Sat, 02 Jan 27 00:00:00 +0600",
+      "description": "Hackers hit several banks in December, disrupting services and triggering losses"
     },
     {
       "title": "Akij Ispat holds dealer conference in Philippines",
@@ -35,13 +49,6 @@
       "source": "The Daily Star",
       "published_at": "Fri, 01 Jan 27 00:00:00 +0600",
       "description": "Brain Station 23, a software development company, is set to be listed on the SME platform of the stock exchanges after receiving regulatory approval to raise Tk 5 crore through a Qualified Investor Offer (QIO)."
-    },
-    {
-      "title": "Stocks rebound in 2026 as daily turnover climbs 59%",
-      "url": "https://www.thedailystar.net/business/economy/news/stocks-rebound-2026-daily-turnover-climbs-59-4374901",
-      "source": "The Daily Star",
-      "published_at": "Fri, 01 Jan 27 00:00:00 +0600",
-      "description": "The country’s stock market witnessed a significant recovery in 2026, with daily average turnover surging by nearly 59 percent, reflecting increased trading activity and improved investor confidence amid expectations of political stability, "
     }
   ],
   "errors": []
